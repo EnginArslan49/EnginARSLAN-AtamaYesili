@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/latest">
-    <img src="https://img.shields.io/badge/SON%20SÜRÜM-v1.0.3-2ea44f?style=for-the-badge" alt="Son Sürüm v1.0.3">
+    <img src="https://img.shields.io/badge/SON%20SÜRÜM-v1.0.4-2ea44f?style=for-the-badge" alt="Son Sürüm v1.0.4">
   </a>
   <a href="https://www.microsoft.com/tr-tr/windows">
     <img src="https://img.shields.io/badge/PLATFORM-Windows%2010%20%7C%2011-blue?style=for-the-badge&logo=windows" alt="Windows 10 ve 11">
@@ -54,13 +54,14 @@ Uygulama sayesinde kullanıcılar hangi eğitim kriterlerini taramak istedikleri
 ## ⬇️ Uygulamayı İndir
 
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/latest">
-    <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.0.3-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.4">
+    <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.0.4-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir">
   </a>
 </p>
 
 | Sürüm | Açıklama | İndirme |
 |---|---|---|
+| v1.0.4 | 4 paralel tarayıcı botu ile yüksek hızlı tarama ve Tarama Sonuç Ekranı | [v1.0.4 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.4) |
 | v1.0.3 | Kurulum sihirbazı, dinamik kriter seçimi, Excel/TXT raporlama ve güvenli kapanış | [v1.0.3 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.3) |
 | v1.0.2 | İki paralel tarayıcı, canlı sayaçlar ve gelişmiş arayüz | [v1.0.2 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.2) |
 | v1.0.1 | İlk sürüm, sıralı ilan tarama sistemi | [v1.0.1 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.1) |
@@ -79,7 +80,7 @@ Uygulama sayesinde kullanıcılar hangi eğitim kriterlerini taramak istedikleri
 
 - Kariyer Kapısı üzerindeki ilanları otomatik olarak tarar.
 - Bilgisayar Programcılığı ve herhangi bir önlisans kriterlerini değerlendirir.
-- İki farklı Chrome tarayıcısı üzerinden paralel tarama gerçekleştirir.
+- **4 farklı Chrome tarayıcısı (bot)** üzerinden eş zamanlı ve yüksek hızlı paralel tarama gerçekleştirir.
 - Tarama sonuçlarını birleştirir ve tekrar eden ilanları temizler.
 
 ### ⚙️ Dinamik Arama Kriterleri
@@ -100,11 +101,12 @@ Uygulama sayesinde kullanıcılar hangi eğitim kriterlerini taramak istedikleri
 
 ### 🎨 Gelişmiş Kullanıcı Arayüzü
 
-- İki aşamalı kurulum ve tarama ekranı.
+- **Üç aşamalı arayüz akışı:** Kurulum ekranı, canlı tarama ekranı ve **Tarama Sonuç Ekranı**.
 - Ekranlar arasında kayma (slide) animasyonu.
-- İki ayrı tarayıcı için bağımsız log panelleri.
+- **4 ayrı tarayıcı botu** için bağımsız log panelleri.
 - Aktif ilan göstergesi.
 - Canlı tarama sayaçları.
+- Tarama tamamlandığında özet verileri sunan özel **Tarama Sonuç Ekranı**.
 - Tam kapsamlı karanlık ve aydınlık tema.
 - Tema değişimine uygun metin ve kontrol renkleri.
 - Kullanıcının geçiş yapacağı temayı gösteren tema butonu.
@@ -118,9 +120,9 @@ Uygulama sayesinde kullanıcılar hangi eğitim kriterlerini taramak istedikleri
 ---
 
 <a id="nasil-calisir"></a>
-## ⚙️ Nasıl Çalışır? (v1.0.3'e göre)
+## ⚙️ Nasıl Çalışır? (v1.0.4'e göre)
 
-Uygulamanın çalışma süreci iki ana aşamadan oluşur.
+Uygulamanın çalışma süreci üç ana aşamadan oluşur.
 
 ### 1. Kurulum Ekranı
 
@@ -143,7 +145,7 @@ Kurulum ekranından tarama ekranına geçişte kayma animasyonu uygulanır.
 Tarama ekranında:
 
 1. Seçilen eğitim kriterlerine göre ilanlar taranmaya başlanır.
-2. İki Chrome tarayıcısı paralel olarak çalışır.
+2. **4 Chrome tarayıcısı (bot)** paralel olarak çalışarak tarama süresini önemli ölçüde kısaltır.
 3. Her tarayıcının işlem kayıtları ayrı log panellerinde gösterilir.
 4. Aktif olarak incelenen ilan takip edilebilir.
 5. Genel durum panosunda yalnızca seçilen kriterlerin sayaçları görüntülenir.
@@ -151,6 +153,15 @@ Tarama ekranında:
 7. Sonuçlar kullanıcının seçtiği dosya formatında kaydedilir.
 
 **Ayarlar butonu:** Tarama ekranındayken seçimleri değiştirmek isterseniz Ayarlar butonuyla kurulum ekranına geri dönebilirsiniz.
+
+### 3. Tarama Sonuç Ekranı
+
+4 botun tüm ilanları taraması ve rapor dosyasını oluşturması tamamlandığında kullanıcı otomatik olarak **Tarama Sonuç Ekranı**na yönlendirilir.
+
+Bu ekranda:
+
+- Tarama sürecinin tamamlandığına dair genel özet görüntülenir.
+- Kriterlere göre eşleşen ilan sayıları ve oluşturulan rapor bilgileri incelenebilir.
 
 ---
 
@@ -166,21 +177,21 @@ Tarama ekranında:
 | Rapor Formatları | Excel (.xlsx), TXT (.txt) |
 | Kullanıcı Hesabı | e-Devlet veya Kariyer Kapısı hesabı gerekmez |
 
-**Not:** Chrome tarayıcısının bilgisayarda kurulu ve güncel olması önerilir. İlk çalıştırmada tarayıcı sürücüsünün otomatik yönetimi için internet bağlantısı gerekir.
+**Not:** Chrome tarayıcısının bilgisayarda kurulu ve güncel olması önerilir. İlk çalıştırmada tarayıcı sürücüsünün otomatik yönetimi için internet bağlantısı gerekir. Ayrıca 4 paralel Chrome oturumu çalıştırılacağı için yeterli sistem belleği (RAM) bulunması önerilir.
 
 ---
 
 <a id="kullanim"></a>
 ## 🚀 Kullanım
 
-1. [Güncel sürümün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.3) açın.
+1. [Güncel sürümün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.4) açın.
 2. İlgili sürümün sayfasındaki EXE dosyasını indirin.
 3. İndirilen dosyayı bilgisayarınızda çalıştırın.
 4. Açılan kurulum ekranında arama kriterlerinizi belirleyin.
 5. Sonuçların kaydedileceği formatı seçin. Varsayılan olarak Excel seçilidir.
 6. **Devam →** butonuna basarak tarama ekranına geçin.
-7. Tarama işlemini uygulama arayüzünden takip edin.
-8. Tarama tamamlandığında oluşturulan rapor dosyasını açın.
+7. 4 paralel botun tarama işlemini uygulama arayüzünden takip edin.
+8. Tarama tamamlandığında açılan **Tarama Sonuç Ekranı**ndan özet bilgileri kontrol edin ve oluşturulan rapor dosyasını açın.
 9. Rapordaki ilan bağlantılarını inceleyerek başvuru koşullarını Kariyer Kapısı üzerinden kontrol edin.
 
 ---
@@ -251,7 +262,21 @@ Uygulamanın bir ilanı raporlaması, o ilana kesin olarak başvurabileceğiniz 
 <a id="surumler"></a>
 ## 📦 Sürümler
 
-### v1.0.3 – Güncel Sürüm
+### v1.0.4 – Güncel Sürüm
+
+**Performans ve Tarama Altyapısı**
+
+- Paralel çalışan Chrome tarayıcı (bot) sayısı **2'den 4'e çıkarılarak** tarama hızı artırıldı.
+- 4 ayrı bot için bağımsız takip ve log yönetimi sağlandı.
+
+**Kullanıcı Arayüzü ve Deneyim**
+
+- Botların ilan taramasını tamamlamasının ardından kullanıcıya özet sunan **Tarama Sonuç Ekranı** eklendi.
+- v1.0.3 sürümündeki kurulum sihirbazı, dinamik kriter seçimi, Excel/TXT raporlama ve güvenli kapanış özelliklerinin tamamı korundu.
+
+[v1.0.4 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.4)
+
+### v1.0.3
 
 **Kurulum ve ekran geçişleri**
 
@@ -340,7 +365,6 @@ Bu proje kişisel ve eğitim amaçlı geliştirilmiştir.
 - Uygulamanın izinsiz şekilde ücretli olarak satılması veya ticari ürün gibi sunulması uygun değildir.
 - Uygulama yeniden dağıtılırken geliştirici ve proje kaynağı belirtilmelidir.
 - Uygulamanın değiştirilmiş sürümleri, orijinal proje ile karıştırılmayacak şekilde paylaşılmalıdır.
-
 
 ---
 
