@@ -1,0 +1,9 @@
+🔔  Aşağıda yer alan kütüphaneler yalnızca projeyi (v1.0.4) EnginARSLAN-AtamaYesili.py dosyası ile geliştirecek kişilerin gereksinim duyduğu kütüphanelerdir ve bu kütüphaneler CMD, PowerShell gibi bir komut ara yüzü aracılığıyla projelerine (pip install kutuphaneAdi) şeklinde indirmelidirler.
+
+1) selenium (Tarayıcı üzerinden veri çekmek için)
+2) openpyxl (Excel çıktıları için)
+3) pyinstaller (Python dosyasını exe dosyasına çevirmek için)
+
+📌  NOT (v1.0.4 - 4 Paralel Bot Sürümü): Bu sürümde aynı anda 4 bot (Chrome penceresi) paralel olarak çalıştığı için sisteminizde yeterli RAM (önerilen en az 8 GB) ve boş disk alanı bulunmasına dikkat ediniz. Selenium tarafından Chrome sürücüsü (ChromeDriver) otomatik olarak yönetildiğinden ek bir kurulum gerekmez.
+
+⚠️  Projeyi tıkla-çalıştır mantığıyla kullanacak kişilerin extra bir şey yapmasına gerek yoktur.
