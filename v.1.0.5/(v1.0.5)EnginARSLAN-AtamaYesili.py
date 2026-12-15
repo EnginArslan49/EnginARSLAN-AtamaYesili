@@ -1,6 +1,12 @@
+# -*- coding: utf-8 -*-
 """
-Engin ARSLAN ile Atama Yeşili - v1.0.5
+Engin ARSLAN ile Atanma Yeşili - v1.0.5
 Kariyer Kapısı İlan Tarama Aracı - 4 Paralel Bot + Bölüm Seçimi
+
+Bot durum sayacı artık:
+- Botlar 600ms aralıklarla SIRAYLA başlatılır (1/4 → 2/4 → 3/4 → 4/4 görünür)
+- 250ms polling ile set'ten anlık doğru değer okunur
+- Bitiş sırası da doğal olarak 4/4 → 3/4 → 2/4 → 1/4 → tamamlandı
 """
 
 import os
@@ -27,7 +33,7 @@ from selenium.common.exceptions import (
 # SABİTLER
 # ------------------------------------------------------------
 SURUM = "v1.0.5"
-PROGRAM_ADI = "Engin ARSLAN ile Atama Yeşili"
+PROGRAM_ADI = "Engin ARSLAN ile Atanma Yeşili"
 HEDEF_URL = "https://kariyerkapisi.gov.tr/isealim"
 
 MIN_BEKLEME = 1.2
@@ -35,6 +41,13 @@ MAX_BEKLEME = 2.2
 ILAN_YUKLEME_BEKLEME = 25
 
 PARALEL_TARAYICI_SAYISI = 4
+
+# Polling aralığı (ms) — bot durum etiketi bu sıklıkta tazelenir.
+BOT_DURUM_POLL_MS = 250
+
+# Botlar arası başlama gecikmesi (ms). Kullanıcının 1/4 → 2/4 → 3/4 → 4/4
+# sırasını gözle görebilmesi için 600ms seçildi.
+BOT_BASLAMA_ARASI_MS = 600
 
 # -----------------------------------------------------------------
 # ÖNLİSANS BÖLÜMLERİ
@@ -471,12 +484,6 @@ def excel_yaz(dosya_yolu, bp_liste, onlisans_liste, secili_kriterler):
 # BOT SINIFI
 # ------------------------------------------------------------
 class KariyerKapisiBot:
-    """
-    Tek bir Chrome oturumu açıp verilen ilan aralığını tarayan sınıf.
-    Not: 'Kaç bot aktif?' bilgisi bu sınıfın sorumluluğunda DEĞİLDİR.
-    O bilgi BotArayuz tarafında tutulur.
-    """
-
     def __init__(self, bot_id, log_cb, ifade_bp, sayaç_cb=None, ilan_cb=None,
                  secilen_kriterler=None):
         self.bot_id = bot_id
@@ -856,14 +863,16 @@ class BotArayuz:
         self.tarama_aktif = False
         self.hazir_bot_sayisi = 0
 
-        # AKTİF BOT SAYACI (thread-safe, idempotent)
+        # AKTİF BOT SAYACI (thread-safe, idempotent, set tabanlı)
         self.aktif_bot_sayisi = 0
         self.aktif_bot_lock = threading.Lock()
-        # Hangi botlar aktif — set ile tutuluyor, aynı bot iki kez sayılmaz
         self.aktif_bot_isimleri = set()
 
-        # Durdurma bayrağı — _birlestir_ve_goster bunu okuyacak
+        # Durdurma bayrağı
         self.durdurma_istendi = False
+
+        # Polling için: tarama hiç başladı mı?
+        self._tarama_hic_basladi = False
 
         self.loglar = []
         self.log_frame_listesi = []
@@ -873,6 +882,9 @@ class BotArayuz:
         self.ekran = None
         self._ekran_kurulum_olustur()
         self.tema_uygula()
+
+        # Bot durum etiketi polling'ini başlat (250ms)
+        self.root.after(BOT_DURUM_POLL_MS, self._bot_durum_poll)
 
     def _guvenli_kapat(self):
         if self.tarama_aktif:
@@ -1030,7 +1042,6 @@ class BotArayuz:
         )
         self.lbl_onlisans_grup.pack(fill="x", pady=(0, 6))
 
-        # "Evet" varsayılan olarak seçili
         self.rd_onlisans_evet = tk.Radiobutton(
             self.cerceve_onlisans,
             text="Evet, 'herhangi bir önlisans' şartlı ilanları da ayrı listede topla",
@@ -1494,35 +1505,50 @@ class BotArayuz:
     # AKTİF BOT SAYACI (thread-safe, idempotent, set tabanlı)
     # --------------------------------------------------------
     def _aktif_bot_artir(self, bot_id):
-        """Belirtilen botu aktifler set'ine ekler. Aynı bot iki kez eklenirse
-        set olduğu için tekrar sayılmaz (idempotent)."""
         with self.aktif_bot_lock:
             self.aktif_bot_isimleri.add(bot_id)
             self.aktif_bot_sayisi = len(self.aktif_bot_isimleri)
             return self.aktif_bot_sayisi
 
     def _aktif_bot_azalt(self, bot_id):
-        """Belirtilen botu aktifler set'inden çıkarır. Set'te yoksa hata
-        vermez (idempotent)."""
         with self.aktif_bot_lock:
             self.aktif_bot_isimleri.discard(bot_id)
             self.aktif_bot_sayisi = len(self.aktif_bot_isimleri)
             return self.aktif_bot_sayisi
 
     def _bot_durum_metni_guncelle(self):
-        """'Botlar: X/4 çalışıyor' metnini günceller.
-        Toplam sayı her zaman PARALEL_TARAYICI_SAYISI sabitinden gelir.
-        Aktif sayı set üzerinden hesaplanır."""
-        with self.aktif_bot_lock:
-            aktif = len(self.aktif_bot_isimleri)
+        # Polling tarafından yönetiliyor.
+        pass
 
-        toplam = PARALEL_TARAYICI_SAYISI
+    # --------------------------------------------------------
+    # BOT DURUM POLLING (250ms)
+    # --------------------------------------------------------
+    def _bot_durum_poll(self):
+        try:
+            if hasattr(self, "lbl_bot_durum") and self.lbl_bot_durum.winfo_exists():
+                with self.aktif_bot_lock:
+                    aktif = len(self.aktif_bot_isimleri)
 
-        if aktif <= 0:
-            metin = "Botlar: tamamlandı"
-        else:
-            metin = f"Botlar: {aktif}/{toplam} çalışıyor"
-        self._bot_durum_guncelle(metin)
+                toplam = PARALEL_TARAYICI_SAYISI
+
+                if aktif <= 0:
+                    if self.durdurma_istendi:
+                        metin = "Botlar: durduruldu"
+                    elif self._tarama_hic_basladi:
+                        metin = "Botlar: tamamlandı"
+                    else:
+                        metin = "Botlar: hazır"
+                else:
+                    metin = f"Botlar: {aktif}/{toplam} çalışıyor"
+
+                self.lbl_bot_durum.configure(text=metin)
+        except Exception:
+            pass
+
+        try:
+            self.root.after(BOT_DURUM_POLL_MS, self._bot_durum_poll)
+        except Exception:
+            pass
 
     # --------------------------------------------------------
     # TARAMA KONTROLÜ
@@ -1531,9 +1557,8 @@ class BotArayuz:
         self.btn_baslat.configure(state="disabled")
         self.btn_durdur.configure(state="normal")
         self.tarama_aktif = True
-
-        # Her yeni taramada durdurma bayrağını sıfırla
         self.durdurma_istendi = False
+        self._tarama_hic_basladi = True
 
         for log in self.loglar:
             log.configure(state="normal")
@@ -1553,12 +1578,9 @@ class BotArayuz:
         self.threadler = []
         self.hazir_bot_sayisi = 0
 
-        # Aktif bot sayacını sıfırla
         with self.aktif_bot_lock:
             self.aktif_bot_isimleri = set()
             self.aktif_bot_sayisi = 0
-
-        self._bot_durum_guncelle("Botlar: başlatılıyor")
 
         ifade_bp = self.secili_bolum.get().strip()
         secili = {
@@ -1567,7 +1589,7 @@ class BotArayuz:
             "onlisans": self.onlisans_dahil_et.get(),
         }
 
-        # ÖNCE tüm botları oluştur
+        # TÜM botları önce oluştur
         for i in range(PARALEL_TARAYICI_SAYISI):
             log_cb = (lambda msg, tip, bid=i + 1: self._log_bot(bid, msg, tip))
             bot = KariyerKapisiBot(
@@ -1580,22 +1602,39 @@ class BotArayuz:
             )
             self.botlar.append(bot)
 
-        # SONRA thread'leri başlat
-        for i, bot in enumerate(self.botlar):
-            th = threading.Thread(
-                target=self._botu_calistir,
-                args=(bot, i, PARALEL_TARAYICI_SAYISI),
-                daemon=True
-            )
-            self.threadler.append(th)
-            th.start()
+        # Botları SIRAYLA başlat (600ms arayla)
+        self._botlari_sirali_baslat(0)
 
+        # Bitiş bekleyicisi
         threading.Thread(target=self._bitis_bekle_ve_birlestir, daemon=True).start()
 
+    def _botlari_sirali_baslat(self, index=0):
+        """
+        Botları 600ms arayla SIRAYLA başlatır. Bu sayede kullanıcı
+        '1/4 → 2/4 → 3/4 → 4/4' sırasını gözle görebilir.
+        """
+        if index >= len(self.botlar):
+            return
+
+        bot = self.botlar[index]
+        th = threading.Thread(
+            target=self._botu_calistir,
+            args=(bot, index, PARALEL_TARAYICI_SAYISI),
+            daemon=True
+        )
+        self.threadler.append(th)
+        th.start()
+
+        # Sonraki botu 600ms sonra başlat
+        if index + 1 < len(self.botlar):
+            self.root.after(
+                BOT_BASLAMA_ARASI_MS,
+                lambda: self._botlari_sirali_baslat(index + 1)
+            )
+
     def _botu_calistir(self, bot, bot_index, toplam_bot):
-        # Botu aktifler set'ine ekle (idempotent, race-safe)
+        # Botu aktifler set'ine ekle → polling bir sonraki 250ms'de gösterecek
         self._aktif_bot_artir(bot.bot_id)
-        self._bot_durum_metni_guncelle()
 
         try:
             bot.tarayici_baslat(slot_index=bot_index)
@@ -1623,7 +1662,6 @@ class BotArayuz:
             bot.tarayiciyi_kapat()
             bot.log("🔒 Tarayıcı kapatıldı.", "info")
             self._aktif_bot_azalt(bot.bot_id)
-            self._bot_durum_metni_guncelle()
 
     def _bitis_bekle_ve_birlestir(self):
         for th in self.threadler:
@@ -1658,7 +1696,6 @@ class BotArayuz:
             self.lbl_bp.configure(text=f"{ifade_bp}: {len(tum_bp)}")
         if self.lbl_onlisans is not None:
             self.lbl_onlisans.configure(text=f"Önlisans: {len(tum_onlisans)}")
-        self._bot_durum_guncelle("Botlar: durduruldu" if durduruldu else "Botlar: tamamlandı")
 
         for bid in range(1, len(self.botlar) + 1):
             self._log_bot(bid, "=" * 55, "info")
@@ -1773,7 +1810,6 @@ class BotArayuz:
         for bot in self.botlar:
             bot.durdur()
         self.btn_durdur.configure(state="disabled")
-        self._bot_durum_guncelle("Botlar: durduruluyor...")
 
     # --------------------------------------------------------
     # BİLGİLENDİRME EKRANI
