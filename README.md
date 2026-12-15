@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v.1.0.5">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5">
     <img src="https://img.shields.io/badge/SON%20SÜRÜM-v1.0.5-2ea44f?style=for-the-badge" alt="Son Sürüm v1.0.5">
   </a>
   <a href="https://www.microsoft.com/tr-tr/windows">
@@ -54,14 +54,14 @@ Uygulama sayesinde kullanıcılar hangi eğitim kriterlerini taramak istedikleri
 ## ⬇️ Uygulamayı İndir
 
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v.1.0.5">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5">
     <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.0.5-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir">
   </a>
 </p>
 
 | Sürüm | Açıklama | İndirme |
 |---|---|---|
-| v1.0.5 | Performans optimizasyonu, kararlılık iyileştirmeleri ve güncel sürüm paketi | [v1.0.5 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v.1.0.5) |
+| v1.0.5 | Performans optimizasyonu, kararlılık iyileştirmeleri ve güncel sürüm paketi | [v1.0.5 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5) |
 | v1.0.4 | 4 paralel tarayıcı botu ile yüksek hızlı tarama ve Tarama Sonuç Ekranı | [v1.0.4 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.4) |
 | v1.0.3 | Kurulum sihirbazı, dinamik kriter seçimi, Excel/TXT raporlama ve güvenli kapanış | [v1.0.3 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.3) |
 | v1.0.2 | İki paralel tarayıcı, canlı sayaçlar ve gelişmiş arayüz | [v1.0.2 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.2) |
@@ -185,7 +185,7 @@ Bu ekranda:
 <a id="kullanim"></a>
 ## 🚀 Kullanım
 
-1. [Güncel sürümün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v.1.0.5) açın.
+1. [Güncel sürümün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5) açın.
 2. İlgili sürümün sayfasındaki EXE dosyasını indirin.
 3. İndirilen dosyayı bilgisayarınızda çalıştırın.
 4. Açılan kurulum ekranında arama kriterlerinizi belirleyin.
@@ -270,7 +270,7 @@ Uygulamanın bir ilanı raporlaması, o ilana kesin olarak başvurabileceğiniz 
 - Tarama altyapısı, süreç yönetimi ve genel kararlılık üzerine iyileştirmeler yapıldı.
 - v1.0.4 sürümündeki 4 paralel tarayıcı botu, Tarama Sonuç Ekranı, dinamik kriter seçimi ve Excel/TXT raporlama özelliklerinin tamamı korundu.
 
-[v1.0.5 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v.1.0.5)
+[v1.0.5 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5)
 
 ### v1.0.4
 
