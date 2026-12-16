@@ -39,7 +39,6 @@
 - [🔄 Önceki Sürümden Farklar](#onceki-surumden-farklar)
 - [✨ Özellikler](#ozellikler)
 - [⚙️ Nasıl Çalışır?](#nasil-calisir)
-- [💻 Sistem Gereksinimleri](#sistem-gereksinimleri)
 - [🚀 Kullanım](#kullanim)
 - [📊 Rapor Formatları](#rapor-formatlari)
 - [⚠️ Önemli Bilgilendirme](#onemli-bilgilendirme)
@@ -257,25 +256,6 @@ Bu ekranda:
 - Oluşturulan rapor dosyasına ilişkin bilgiler görüntülenebilir.
 
 </details>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
-</p>
-
-<a id="sistem-gereksinimleri"></a>
-
-## 💻 Sistem Gereksinimleri
-
-| Gereksinim | Açıklama |
-|---|---|
-| İşletim Sistemi | Windows 10 veya Windows 11 |
-| Tarayıcı | Google Chrome |
-| İnternet | Aktif internet bağlantısı |
-| Python | Yayımlanan EXE sürümünü kullanmak için gerekli değildir |
-| Rapor Formatları | Excel (`.xlsx`), TXT (`.txt`) |
-| Kullanıcı Hesabı | e-Devlet veya Kariyer Kapısı hesabı gerekmez |
-
-> **Not:** Google Chrome tarayıcısının bilgisayarda kurulu ve güncel olması önerilir. İlk çalıştırmada tarayıcı sürücüsünün otomatik yönetimi için internet bağlantısı gerekir. Ayrıca 4 paralel Chrome oturumu çalıştırılacağı için yeterli sistem belleği (RAM) bulunması önerilir.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
