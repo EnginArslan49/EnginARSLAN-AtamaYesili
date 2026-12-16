@@ -1,33 +1,47 @@
-🌱 Engin ARSLAN ile Atama Yeşili
+<!-- Üst banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b4332,50:2d6a4f,100:40916c&height=210&section=header&text=Engin%20ARSLAN%20ile%20Atama%20Ye%C5%9Fili&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Kariyer%20Kap%C4%B1s%C4%B1%20%C4%B0lan%20Tarama%20ve%20Raporlama%20Otomasyonu&descAlignY=62&descSize=17" width="100%" alt="Engin ARSLAN ile Atama Yeşili Banner"/>
+</div>
 
-<p align="center">
-  <strong>Kariyer Kapısı ilanlarını otomatik tarayan, eğitim kriterlerinize uygun ilanları Excel veya TXT raporuna dönüştüren Windows masaüstü uygulaması.</strong>
-</p>
+<!-- Dinamik alt başlık -->
+<div align="center">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=75&lines=Kariyer+Kap%C4%B1s%C4%B1+ilanlar%C4%B1n%C4%B1+4+bot+ile+otomatik+taray%C4%B1n.;%C3%96nlisans+ve+Lisans+kriterlerinize+uygun+Excel%2FTXT+raporu+al%C4%B1n." alt="Dinamik proje açıklaması"/>
+  </a>
+</div>
 
+<!-- Proje rozetleri -->
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5">
-    <img src="https://img.shields.io/badge/SON%20SÜRÜM-v1.0.5-2ea44f?style=for-the-badge" alt="Son Sürüm v1.0.5">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0">
+    <img src="https://img.shields.io/badge/SON%20SÜRÜM-v1.1.0-2ea44f?style=for-the-badge" alt="Son Sürüm v1.1.0"/>
   </a>
   <a href="https://www.microsoft.com/tr-tr/windows">
-    <img src="https://img.shields.io/badge/PLATFORM-Windows%2010%20%7C%2011-blue?style=for-the-badge&logo=windows" alt="Windows 10 ve 11">
+    <img src="https://img.shields.io/badge/PLATFORM-Windows%2010%20%7C%2011-blue?style=for-the-badge&logo=windows" alt="Windows 10 ve 11"/>
   </a>
   <a href="https://www.python.org/">
-    <img src="https://img.shields.io/badge/LANGUAGE-Python-yellow?style=for-the-badge&logo=python" alt="Python">
+    <img src="https://img.shields.io/badge/LANGUAGE-Python-yellow?style=for-the-badge&logo=python" alt="Python"/>
   </a>
 </p>
 
----
+<!-- v1.1.0 kurulum ekranı -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/EnginArslan49/EnginARSLAN-AtamaYesili/master/v1.1.0/arayuzler/001-Kurulum%20Sayfas%C4%B1%20-%C3%96nlisans-%20Light%20(Ayd%C4%B1nl%C4%B1k)%20Tema.png" width="85%" alt="Atama Yeşili v1.1.0 Kurulum Ekranı - Önlisans - Light Tema"/>
+</div>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 ## 📑 İçindekiler
 
 - [📌 Proje Hakkında](#proje-hakkinda)
 - [⬇️ Uygulamayı İndir](#uygulamayi-indir)
+- [🔄 Önceki Sürümden Farklar](#onceki-surumden-farklar)
 - [✨ Özellikler](#ozellikler)
 - [⚙️ Nasıl Çalışır?](#nasil-calisir)
 - [💻 Sistem Gereksinimleri](#sistem-gereksinimleri)
 - [🚀 Kullanım](#kullanim)
 - [📊 Rapor Formatları](#rapor-formatlari)
-- [📦 Sürümler](#surumler)
 - [⚠️ Önemli Bilgilendirme](#onemli-bilgilendirme)
 - [📜 Kullanım Koşulları](#kullanim-kosullari)
 - [📱 İletişim ve Sosyal Medya](#iletisim-ve-sosyal-medya)
@@ -35,138 +49,221 @@
 ---
 
 <a id="proje-hakkinda"></a>
+
 ## 📌 Proje Hakkında
 
-**Engin ARSLAN ile Atama Yeşili**, Kariyer Kapısı platformunda yayımlanan kamu personeli alım ilanlarını belirlenen eğitim kriterlerine göre otomatik olarak taramak ve uygun ilanları Excel veya TXT raporu hâlinde sunmak amacıyla geliştirilmiş bir Windows masaüstü uygulamasıdır.
+**Engin ARSLAN ile Atama Yeşili**, Kariyer Kapısı platformunda yayımlanan kamu personeli alım ilanlarını belirlenen eğitim düzeylerine ve bölümlere göre otomatik olarak taramak, uygun ilanları Excel veya TXT raporu hâlinde sunmak amacıyla geliştirilmiş bir Windows masaüstü uygulamasıdır.
 
-Uygulama, özellikle aşağıdaki eğitim kriterlerine yönelik ilanları takip etmek isteyen kullanıcılar için hazırlanmıştır:
+**v1.1.0 sürümüyle birlikte uygulamanın eğitim düzeyi kapsamı genişletilerek hem önlisans hem de lisans mezuniyet şartlarına yönelik ilanların taranabilmesi sağlanmıştır.**
 
-1. **Bilgisayar Programcılığı:** Bilgisayar Programcılığı mezuniyet şartını içeren ilanlar.
-2. **Herhangi Bir Önlisans:** Herhangi bir önlisans programından mezun olma şartını içeren ilanlar.
+Uygulama, aşağıdaki eğitim düzeylerine yönelik ilanları takip etmek isteyen kullanıcılar için hazırlanmıştır:
 
-Uygulama sayesinde kullanıcılar hangi eğitim kriterlerini taramak istediklerini ve sonuçların hangi formatta kaydedileceğini kendileri belirleyebilir.
+1. **Önlisans Bölümleri (265 Bölüm):** Belirlenen önlisans programlarına veya herhangi bir önlisans programından mezun olma şartına yönelik ilanlar.
+2. **Lisans Bölümleri:** Lisans düzeyindeki bölüm ve mezuniyet şartlarına yönelik ilanlar.
 
-**Önemli:** Uygulama yalnızca ilanları tarar ve raporlar. Kullanıcı adına başvuru yapmaz, kişisel hesaplara giriş gerçekleştirmez ve e-Devlet şifresi talep etmez.
+Kullanıcılar hangi eğitim düzeyinde ve hangi bölümlerde tarama yapılacağını, sonuçların hangi formatta kaydedileceğini kendileri belirleyebilir.
 
----
+> **💡 Önemli Not:** Uygulama yalnızca ilanları tarar ve raporlar. Kullanıcı adına başvuru yapmaz, kişisel hesaplara giriş gerçekleştirmez ve e-Devlet şifresi talep etmez.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="uygulamayi-indir"></a>
+
 ## ⬇️ Uygulamayı İndir
 
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5">
-    <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.0.5-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0">
+    <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.1.0-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir"/>
   </a>
 </p>
 
-| Sürüm | Açıklama | İndirme |
-|---|---|---|
-| v1.0.5 | Performans optimizasyonu, kararlılık iyileştirmeleri ve güncel sürüm paketi | [v1.0.5 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5) |
-| v1.0.4 | 4 paralel tarayıcı botu ile yüksek hızlı tarama ve Tarama Sonuç Ekranı | [v1.0.4 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.4) |
-| v1.0.3 | Kurulum sihirbazı, dinamik kriter seçimi, Excel/TXT raporlama ve güvenli kapanış | [v1.0.3 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.3) |
-| v1.0.2 | İki paralel tarayıcı, canlı sayaçlar ve gelişmiş arayüz | [v1.0.2 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.2) |
-| v1.0.1 | İlk sürüm, sıralı ilan tarama sistemi | [v1.0.1 İndirme Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.1) |
+<details open>
+  <summary><strong>📥 v1.1.0 İndirme ve Kurulum Dosyaları</strong></summary>
+
+**Güncel sürüm:** v1.1.0
+
+**Yayın tarihi:** 16 Aralık 2026
+
+**Sürümün öne çıkan yenilikleri:**
+
+- Lisans bölümleri desteği.
+- Genişletilmiş bölüm seçim altyapısı.
+- Önlisans ve lisans düzeyinde ilan tarama desteği.
+- Önceki sürümdeki 265 önlisans bölümünün korunması.
+
+<p align="center">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0">
+    <img src="https://img.shields.io/badge/v1.1.0%20İNDİR-GitHub%20Releases-2ea44f?style=for-the-badge&logo=github" alt="v1.1.0 İndir"/>
+  </a>
+</p>
+
+</details>
 
 **Diğer bağlantılar:**
 
 - [Tüm Sürümleri Görüntüle](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases)
 - [En Son Sürümü Görüntüle](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/latest)
+- [Proje Kaynak Kodları](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili)
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
+
+<a id="onceki-surumden-farklar"></a>
+
+## 🔄 Önceki Sürümden Farklar
+
+v1.1.0 sürümü, v1.0.5 sürümündeki mevcut özellikleri koruyarak eğitim düzeyi ve bölüm seçimi kapsamını genişletmektedir.
+
+| Özellik | v1.0.5 | v1.1.0 |
+|---|---|---|
+| Önlisans bölümleri | 265 bölüm | Korundu |
+| Lisans bölümleri | Bulunmuyor | Eklendi |
+| Eğitim düzeyi seçimi | Önlisans | Önlisans ve Lisans |
+| Bölüm seçimi | Destekleniyor | Genişletildi |
+| Bölüm bazlı tarama | Var | Korundu |
+| 4 paralel tarayıcı botu | Var | Korundu |
+| Excel ve TXT raporlama | Var | Korundu |
+| Gelişmiş durdurma | Var | Korundu |
+| Tarama Sonuç Ekranı | Var | Korundu |
+| Karanlık ve aydınlık tema | Var | Korundu |
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="ozellikler"></a>
+
 ## ✨ Özellikler
 
-### 🔍 Otomatik İlan Tarama
+<details open>
+  <summary><strong>🔍 Otomatik ve Bölüm Bazlı İlan Tarama</strong> <em>(Detaylar için tıklayın)</em></summary>
 
 - Kariyer Kapısı üzerindeki ilanları otomatik olarak tarar.
-- Bilgisayar Programcılığı ve herhangi bir önlisans kriterlerini değerlendirir.
-- **4 farklı Chrome tarayıcısı (bot)** üzerinden eş zamanlı ve yüksek hızlı paralel tarama gerçekleştirir.
-- Tarama sonuçlarını birleştirir ve tekrar eden ilanları temizler.
+- **265 önlisans bölümü** ve lisans düzeyindeki bölümler için eşleştirme yapar.
+- Önlisans ve lisans eğitim düzeylerine yönelik ilanları değerlendirir.
+- **4 farklı Chrome tarayıcısı (bot)** üzerinden eş zamanlı ve paralel tarama gerçekleştirir.
+- Tarama sonuçlarını birleştirir ve tekrar eden ilan kayıtlarını temizler.
 
-### ⚙️ Dinamik Arama Kriterleri
+</details>
 
-- Kullanıcı taramak istediği eğitim kriterlerini kendisi seçebilir.
-- İki kriter de varsayılan olarak seçili gelir.
-- İstenmeyen kriterler devre dışı bırakılabilir.
-- Genel durum panosu yalnızca seçilen kriterlerin sayaçlarını gösterir.
-- Tarama sırasında Ayarlar butonuyla kurulum ekranına geri dönülebilir.
+<details open>
+  <summary><strong>⚙️ Dinamik Arama ve Genişletilmiş Bölüm Seçimi</strong> <em>(Detaylar için tıklayın)</em></summary>
 
-### 📄 Excel ve TXT Raporlama
+- Kullanıcı taramak istediği eğitim düzeyini (Önlisans / Lisans) seçebilir.
+- İlgili eğitim düzeyine ait bölümler arasından seçim yapabilir.
+- Birden fazla bölüm veya kriter aynı anda etkinleştirilebilir.
+- İstenmeyen bölümler devre dışı bırakılabilir.
+- Genel durum panosu yalnızca seçilen kriterlerin ve bölümlerin sayaçlarını gösterir.
+- Tarama sırasında **Ayarlar** butonuyla kurulum ekranına geri dönülerek seçimler güncellenebilir.
 
-- Sonuçlar Excel (.xlsx) veya TXT formatında kaydedilebilir.
+</details>
+
+<details open>
+  <summary><strong>📄 Excel ve TXT Raporlama</strong> <em>(Detaylar için tıklayın)</em></summary>
+
+- Sonuçlar Excel (`.xlsx`) veya TXT (`.txt`) formatında kaydedilebilir.
 - Excel varsayılan çıktı formatıdır.
-- Excel raporunda kriterler ayrı çalışma sayfalarında gösterilir.
-- Excel sütun başlıkları renklendirilir ve sütun genişlikleri otomatik ayarlanır.
-- TXT raporunda yalnızca seçilen kriterlere ait bölümler yer alır.
+- Excel raporunda seçilen bölüm ve kriterler ayrı çalışma sayfalarında (sheet) düzenlenir.
+- Excel sütun başlıkları renklendirilir.
+- Sütun genişlikleri içeriklere göre otomatik ayarlanır.
+- TXT raporunda yalnızca seçilen kriter ve bölümlere ait sonuçlar yer alır.
 
-### 🎨 Gelişmiş Kullanıcı Arayüzü
+</details>
 
-- **Üç aşamalı arayüz akışı:** Kurulum ekranı, canlı tarama ekranı ve **Tarama Sonuç Ekranı**.
+<details open>
+  <summary><strong>🎨 Gelişmiş Kullanıcı Arayüzü</strong> <em>(Detaylar için tıklayın)</em></summary>
+
+- **Üç aşamalı arayüz akışı:** Kurulum ekranı, canlı tarama ekranı ve Tarama Sonuç Ekranı.
 - Ekranlar arasında kayma (slide) animasyonu.
 - **4 ayrı tarayıcı botu** için bağımsız log panelleri.
 - Aktif ilan göstergesi.
 - Canlı tarama sayaçları.
-- Tarama tamamlandığında özet verileri sunan özel **Tarama Sonuç Ekranı**.
-- Tam kapsamlı karanlık ve aydınlık tema.
+- Tarama tamamlandığında özet verileri sunan özel Tarama Sonuç Ekranı.
+- Tam kapsamlı karanlık (Dark) ve aydınlık (Light) tema desteği.
 - Tema değişimine uygun metin ve kontrol renkleri.
 - Kullanıcının geçiş yapacağı temayı gösteren tema butonu.
 
-### 🛡️ Güvenlik ve Kararlılık
+</details>
 
+<details open>
+  <summary><strong>🛡️ Güvenlik, Kararlılık ve Gelişmiş Durdurma</strong> <em>(Detaylar için tıklayın)</em></summary>
+
+- **Gelişmiş durdurma** mekanizması sayesinde tarama işlemi güvenli biçimde sonlandırılabilir.
 - Uygulama kapatılırken açık Chrome pencereleri güvenli şekilde kapatılır.
 - Arka planda çalışan Chrome süreçlerinin açık kalması önlenmeye çalışılır.
-- Tarama sırasında uygulamanın aniden kapanmasından kaynaklanabilecek süreç sorunları azaltılır.
+- Tarama ve uygulama kapanış süreçlerinde oluşabilecek sorunlar azaltılır.
 
----
+</details>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="nasil-calisir"></a>
-## ⚙️ Nasıl Çalışır? (v1.0.5'e göre)
+
+## ⚙️ Nasıl Çalışır?
 
 Uygulamanın çalışma süreci üç ana aşamadan oluşur.
 
-### 1. Kurulum Ekranı
+<details open>
+  <summary><strong>1️⃣ Kurulum Ekranı</strong></summary>
 
 Uygulama ilk açıldığında doğrudan tarama ekranı yerine kurulum ekranı görüntülenir.
 
 Bu ekranda kullanıcı:
 
-- Tarama yapmak istediği eğitim kriterlerini seçer.
-- Bilgisayar Programcılığı kriterini etkinleştirebilir veya devre dışı bırakabilir.
-- Herhangi bir önlisans kriterini etkinleştirebilir veya devre dışı bırakabilir.
+- Tarama yapmak istediği eğitim düzeyini (**Önlisans veya Lisans**) seçer.
+- İlgili eğitim düzeyindeki bölümleri belirler.
+- Birden fazla bölüm veya kriteri aynı anda etkinleştirebilir.
+- İstemediği bölümleri devre dışı bırakabilir.
 - Sonuçların Excel veya TXT formatında kaydedilmesini belirler.
-- Varsayılan olarak seçili gelen iki eğitim kriterini ve Excel çıktı formatını değiştirebilir.
 
 Seçimler tamamlandıktan sonra **Devam →** butonuna basılarak tarama ekranına geçilir.
 
-### 2. Tarama Ekranı
+</details>
+
+<details open>
+  <summary><strong>2️⃣ Tarama Ekranı</strong></summary>
 
 Kurulum ekranından tarama ekranına geçişte kayma animasyonu uygulanır.
 
 Tarama ekranında:
 
-1. Seçilen eğitim kriterlerine göre ilanlar taranmaya başlanır.
-2. **4 Chrome tarayıcısı (bot)** paralel olarak çalışarak tarama süresini önemli ölçüde kısaltır.
+1. Seçilen önlisans ve/veya lisans bölümlerine göre ilanlar taranmaya başlanır.
+2. **4 Chrome tarayıcısı (bot)** paralel olarak çalışarak tarama süresini kısaltır.
 3. Her tarayıcının işlem kayıtları ayrı log panellerinde gösterilir.
 4. Aktif olarak incelenen ilan takip edilebilir.
 5. Genel durum panosunda yalnızca seçilen kriterlerin sayaçları görüntülenir.
-6. Bulunan ilanlar birleştirilir ve tekrar eden kayıtlar temizlenir.
-7. Sonuçlar kullanıcının seçtiği dosya formatında kaydedilir.
+6. İstenildiği anda gelişmiş durdurma mekanizmasıyla tarama güvenli şekilde durdurulabilir.
+7. Bulunan ilanlar birleştirilir ve tekrar eden kayıtlar temizlenir.
+8. Sonuçlar kullanıcının seçtiği dosya formatında kaydedilir.
 
-**Ayarlar butonu:** Tarama ekranındayken seçimleri değiştirmek isterseniz Ayarlar butonuyla kurulum ekranına geri dönebilirsiniz.
+**Ayarlar butonu:** Tarama ekranındayken bölüm veya format seçimlerini değiştirmek isterseniz Ayarlar butonuyla kurulum ekranına geri dönebilirsiniz.
 
-### 3. Tarama Sonuç Ekranı
+</details>
 
-4 botun tüm ilanları taraması ve rapor dosyasını oluşturması tamamlandığında kullanıcı otomatik olarak **Tarama Sonuç Ekranı**na yönlendirilir.
+<details open>
+  <summary><strong>3️⃣ Tarama Sonuç Ekranı</strong></summary>
+
+4 botun ilan tarama işlemlerini ve rapor oluşturma sürecini tamamlamasının ardından kullanıcı otomatik olarak **Tarama Sonuç Ekranı**na yönlendirilir.
 
 Bu ekranda:
 
 - Tarama sürecinin tamamlandığına dair genel özet görüntülenir.
-- Kriterlere göre eşleşen ilan sayıları ve oluşturulan rapor bilgileri incelenebilir.
+- Seçilen bölümlere göre eşleşen ilan sayıları incelenebilir.
+- Oluşturulan rapor dosyasına ilişkin bilgiler görüntülenebilir.
 
----
+</details>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="sistem-gereksinimleri"></a>
+
 ## 💻 Sistem Gereksinimleri
 
 | Gereksinim | Açıklama |
@@ -175,61 +272,69 @@ Bu ekranda:
 | Tarayıcı | Google Chrome |
 | İnternet | Aktif internet bağlantısı |
 | Python | Yayımlanan EXE sürümünü kullanmak için gerekli değildir |
-| Rapor Formatları | Excel (.xlsx), TXT (.txt) |
+| Rapor Formatları | Excel (`.xlsx`), TXT (`.txt`) |
 | Kullanıcı Hesabı | e-Devlet veya Kariyer Kapısı hesabı gerekmez |
 
-**Not:** Chrome tarayıcısının bilgisayarda kurulu ve güncel olması önerilir. İlk çalıştırmada tarayıcı sürücüsünün otomatik yönetimi için internet bağlantısı gerekir. Ayrıca 4 paralel Chrome oturumu çalıştırılacağı için yeterli sistem belleği (RAM) bulunması önerilir.
+> **Not:** Google Chrome tarayıcısının bilgisayarda kurulu ve güncel olması önerilir. İlk çalıştırmada tarayıcı sürücüsünün otomatik yönetimi için internet bağlantısı gerekir. Ayrıca 4 paralel Chrome oturumu çalıştırılacağı için yeterli sistem belleği (RAM) bulunması önerilir.
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="kullanim"></a>
+
 ## 🚀 Kullanım
 
-1. [Güncel sürümün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5) açın.
+1. [v1.1.0 sürümünün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0) açın.
 2. İlgili sürümün sayfasındaki EXE dosyasını indirin.
 3. İndirilen dosyayı bilgisayarınızda çalıştırın.
-4. Açılan kurulum ekranında arama kriterlerinizi belirleyin.
+4. Açılan kurulum ekranında taramak istediğiniz eğitim düzeyini ve bölümleri belirleyin.
 5. Sonuçların kaydedileceği formatı seçin. Varsayılan olarak Excel seçilidir.
 6. **Devam →** butonuna basarak tarama ekranına geçin.
 7. 4 paralel botun tarama işlemini uygulama arayüzünden takip edin.
-8. Tarama tamamlandığında açılan **Tarama Sonuç Ekranı**ndan özet bilgileri kontrol edin ve oluşturulan rapor dosyasını açın.
-9. Rapordaki ilan bağlantılarını inceleyerek başvuru koşullarını Kariyer Kapısı üzerinden kontrol edin.
+8. Tarama tamamlandığında açılan **Tarama Sonuç Ekranı**ndan özet bilgileri kontrol edin.
+9. Oluşturulan rapor dosyasını açın.
+10. Rapordaki ilan bağlantılarını inceleyerek başvuru koşullarını Kariyer Kapısı üzerinden kontrol edin.
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="rapor-formatlari"></a>
+
 ## 📊 Rapor Formatları
 
 Uygulama, kullanıcı tercihine göre iki farklı rapor formatı sunar.
 
-### 📗 Excel (.xlsx)
+### 📗 Excel (`.xlsx`)
 
 Excel varsayılan çıktı formatıdır.
 
 Excel raporunda:
 
-- Bilgisayar Programcılığı ve herhangi bir önlisans kriterleri ayrı çalışma sayfalarında (sheet) oluşturulur.
+- Seçilen önlisans ve lisans kriterleri/bölümleri ayrı çalışma sayfalarında (sheet) oluşturulur.
 - Sütun başlıkları renklendirilir.
 - Sütun genişlikleri içeriklere göre otomatik ayarlanır.
 - İlan bilgileri düzenli ve okunabilir şekilde sunulur.
 
-### 📄 TXT (.txt)
+### 📄 TXT (`.txt`)
 
 TXT formatı tercih edildiğinde:
 
-- Yalnızca kullanıcının seçtiği kriterlere ait bölümler rapora eklenir.
+- Yalnızca kullanıcının seçtiği kriter ve bölümlere ait sonuçlar rapora eklenir.
 - İlanlar ayrı bölümler altında listelenir.
 - Kurum, ilan ve alt başlık bilgileri gösterilir.
 - İlan bağlantıları rapora eklenir.
 
-Örnek TXT rapor görünümü:
+<details>
+  <summary><strong>📄 Örnek TXT Rapor Görünümünü Göster / Gizle</strong></summary>
 
 ```text
 ============================================================
              Engin ARSLAN ile Atama Yeşili
 ============================================================
 
-Tarih: 13.10.2026 14:35
+Tarih: 16.12.2026 19:05
 
 [BÖLÜM 1] BİLGİSAYAR PROGRAMCILIĞI MEZUNU İLANLAR
 
@@ -237,17 +342,18 @@ Tarih: 13.10.2026 14:35
    Alt Başlık: TKN 01 Tekniker (Erkek)
    Link: https://kariyerkapisi.gov.tr/...
 
-[BÖLÜM 2] HERHANGİ BİR ÖNLİSANS BÖLÜMÜNDEN
-MEZUN OLMAK ŞARTLI İLANLAR
+[BÖLÜM 2] SEÇİLEN LİSANS / ÖNLİSANS BÖLÜM İLANLARI
 
 1. ÖRNEK KURUM - Örnek Personel Alımı
-   Alt Başlık: ST 01
+   Alt Başlık: UZ 01
    Link: https://kariyerkapisi.gov.tr/...
 
 ============================================================
 ```
 
 *Yukarıdaki kayıtlar yalnızca örnek gösterim amacıyla hazırlanmıştır.*
+
+</details>
 
 **Başvuru öncesinde dikkat edilmesi gerekenler:**
 
@@ -256,103 +362,14 @@ MEZUN OLMAK ŞARTLI İLANLAR
 - Başvuru tarihlerini ve son başvuru saatini doğrulayın.
 - İlanın güncel durumunu Kariyer Kapısı üzerinden kontrol edin.
 
-Uygulamanın bir ilanı raporlaması, o ilana kesin olarak başvurabileceğiniz veya atanabileceğiniz anlamına gelmez. Başvuru ekranını açarak özel başvuru şartı varsa kontrol etmeniz gerekmektedir. Proje yalnızca belirtmiş olduğunuz ilanları filtreleyip sonucu karşınıza getirmektedir.
+> **Önemli:** Uygulamanın bir ilanı raporlaması, o ilana kesin olarak başvurabileceğiniz veya atanabileceğiniz anlamına gelmez. Nihai uygunluk değerlendirmesi ilgili kurumun resmî ilan metnine ve başvuru ekranındaki şartlara göre yapılmalıdır. Uygulama yalnızca belirlediğiniz kriterlere göre ilanları filtreleyerek sonuçları karşınıza getirir.
 
----
-
-<a id="surumler"></a>
-## 📦 Sürümler
-
-### v1.0.5 – Güncel Sürüm
-
-**Genel İyileştirmeler ve Kararlılık**
-
-- Tarama altyapısı, süreç yönetimi ve genel kararlılık üzerine iyileştirmeler yapıldı.
-- v1.0.4 sürümündeki 4 paralel tarayıcı botu, Tarama Sonuç Ekranı, dinamik kriter seçimi ve Excel/TXT raporlama özelliklerinin tamamı korundu.
-
-[v1.0.5 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.5)
-
-### v1.0.4
-
-**Performans ve Tarama Altyapısı**
-
-- Paralel çalışan Chrome tarayıcı (bot) sayısı **2'den 4'e çıkarılarak** tarama hızı artırıldı.
-- 4 ayrı bot için bağımsız takip ve log yönetimi sağlandı.
-
-**Kullanıcı Arayüzü ve Deneyim**
-
-- Botların ilan taramasını tamamlamasının ardından kullanıcıya özet sunan **Tarama Sonuç Ekranı** eklendi.
-- v1.0.3 sürümündeki kurulum sihirbazı, dinamik kriter seçimi, Excel/TXT raporlama ve güvenli kapanış özelliklerinin tamamı korundu.
-
-[v1.0.4 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.4)
-
-### v1.0.3
-
-**Kurulum ve ekran geçişleri**
-
-- İki aşamalı Wizard (Sihirbaz) ekranı eklendi.
-- Uygulama açılışında Kurulum ekranı gösterilmeye başlandı.
-- Kurulum ekranından tarama ekranına geçiş için kayma (slide) animasyonu eklendi.
-- Ayarlar butonuyla tarama ekranından kurulum ekranına geri dönme özelliği eklendi.
-
-**Arama kriterleri**
-
-- Kullanıcının arama kriterlerini dinamik olarak seçebilmesi sağlandı.
-- Bilgisayar Programcılığı ve herhangi bir önlisans kriterleri varsayılan olarak seçili hâle getirildi.
-- Genel durum panosu seçilen kriterlere göre dinamikleştirildi.
-- Seçilmeyen kriterlerin sayaçları gizlendi.
-
-**Çıktı seçenekleri**
-
-- Excel (.xlsx) raporlama desteği eklendi.
-- TXT raporlama seçeneği korundu.
-- Excel varsayılan çıktı formatı olarak belirlendi.
-- Excel raporunda iki ayrı çalışma sayfası oluşturuldu.
-- Excel sütun başlıkları renklendirildi ve sütun genişlikleri otomatik ayarlandı.
-- TXT raporunda yalnızca seçilen kriterlerin bölümlerinin oluşturulması sağlandı.
-
-**Arayüz ve tema**
-
-- Karanlık ve aydınlık tema uyumluluğu geliştirildi.
-- RadioButton, CheckButton ve log alanlarının tema uyumsuzlukları giderildi.
-- Tema butonunun metni geçiş yapılacak temayı gösterecek şekilde değiştirildi.
-- Log yazı renkleri açık temada siyah, koyu temada beyaz olacak şekilde düzenlendi.
-
-**Güvenlik ve kararlılık**
-
-- Uygulama kapatılırken Chrome pencerelerinin güvenli şekilde kapatılması sağlandı.
-- Arka planda açık kalan Chrome pencereleriyle ilgili sorunlar için kapatma koruması eklendi.
-
-[v1.0.3 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.3)
-
-### v1.0.2
-
-- İki paralel Chrome botu ile eş zamanlı tarama.
-- İki ayrı tarama ve log paneli.
-- Tarayıcı pencerelerinin yan yana konumlandırılması.
-- Aktif ilan bilgisinin gösterilmesi.
-- Canlı tarama sayaçları.
-- Karanlık ve aydınlık tema desteği.
-- Alt başlık bilgilerinin raporlanması (TKN 01, ST 01 vb.).
-- Tarama sonuçlarının birleştirilmesi.
-- Tekrar eden ilan kayıtlarının temizlenmesi.
-
-[v1.0.2 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.2)
-
-### v1.0.1 – İlk Sürüm
-
-- Tek bot ile sıralı ilan tarama.
-- Bilgisayar Programcılığı kriteri.
-- Herhangi bir önlisans kriteri.
-- TXT raporunda iki ayrı sonuç bölümü.
-- Tarama sürecinin uygulama arayüzünden takip edilmesi.
-- Tarama tamamlandığında Chrome penceresinin kapatılması.
-
-[v1.0.1 Sürüm Sayfası](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.0.1)
-
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="onemli-bilgilendirme"></a>
+
 ## ⚠️ Önemli Bilgilendirme
 
 - Bu uygulama bağımsız bir projedir; Kariyer Kapısı'nın resmî uygulaması değildir.
@@ -361,12 +378,15 @@ Uygulamanın bir ilanı raporlaması, o ilana kesin olarak başvurabileceğiniz 
 - İlanların içeriği, uygunluk şartları ve başvuru tarihleri zaman içinde değişebilir.
 - Tarama sonuçları teknik veya içerik kaynaklı nedenlerle eksik olabilir.
 - İnternet bağlantısı, Kariyer Kapısı'nın erişilebilirliği ve sayfa yapısındaki değişiklikler tarama performansını etkileyebilir.
-- Uygulama başvuru yapmaz, kullanıcı adına işlem gerçekleştirmez ve Atama garantisi vermez.
+- Uygulama başvuru yapmaz, kullanıcı adına işlem gerçekleştirmez ve atama garantisi vermez.
 - Nihai uygunluk değerlendirmesi ilgili kurumun yayımladığı resmî ilan metnine göre yapılmalıdır.
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="kullanim-kosullari"></a>
+
 ## 📜 Kullanım Koşulları
 
 Bu proje kişisel ve eğitim amaçlı geliştirilmiştir.
@@ -376,28 +396,32 @@ Bu proje kişisel ve eğitim amaçlı geliştirilmiştir.
 - Uygulama yeniden dağıtılırken geliştirici ve proje kaynağı belirtilmelidir.
 - Uygulamanın değiştirilmiş sürümleri, orijinal proje ile karıştırılmayacak şekilde paylaşılmalıdır.
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
 
 <a id="iletisim-ve-sosyal-medya"></a>
+
 ## 📱 İletişim ve Sosyal Medya
 
 Projeyle ilgili görüş, öneri, hata bildirimi ve geliştirme talepleri için aşağıdaki kanalları kullanabilirsiniz.
 
 <p align="center">
   <a href="https://github.com/EnginArslan49?tab=repositories" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-Projelerim-181717?style=for-the-badge&logo=github" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-Projelerim-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="https://www.instagram.com/49engn04" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-Takip%20Et-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+    <img src="https://img.shields.io/badge/Instagram-Takip%20Et-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="https://www.youtube.com/@ramkafe" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/YouTube-RAM%20Kafe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+    <img src="https://img.shields.io/badge/YouTube-RAM%20Kafe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
   <a href="https://www.linkedin.com/in/engin-arslan-49e04/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Engin%20Arslan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Engin%20Arslan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
 <p align="center">
-  <strong>Saygılarımla <sub> Engin ARSLAN</sub></strong>
+  <strong>Saygılarımla,</strong><br/>
+  <strong>Engin ARSLAN</strong>
 </p>
