@@ -1,0 +1,15 @@
+🔔  Aşağıda yer alan kütüphaneler yalnızca projeyi (v1.1.0) "(v1.1.0)EnginARSLAN-AtamaYesili.py" dosyası ile geliştirecek kişilerin gereksinim duyduğu kütüphanelerdir ve bu kütüphaneler CMD, PowerShell gibi bir komut arayüzü aracılığıyla projelerine (pip install kutuphaneAdi) şeklinde indirmelidirler.
+
+1) selenium (Tarayıcı üzerinden veri çekmek için)
+2) openpyxl (Excel çıktıları için)
+3) pyinstaller (Python dosyasını exe dosyasına çevirmek için)
+
+📌  NOT (v1.1.0 - 4 Paralel Bot + Mezuniyet Derecesi + Bölüm Seçimi Sürümü): Bu sürümde aynı anda 4 bot (Chrome penceresi) paralel olarak çalıştığı için sisteminizde yeterli RAM (önerilen en az 8 GB) ve boş disk alanı bulunmasına dikkat ediniz. Selenium tarafından Chrome sürücüsü (ChromeDriver) otomatik olarak yönetildiğinden ek bir kurulum gerekmez. Bu sürümde kullanıcı ilk olarak mezuniyet derecesini (Önlisans / Lisans) seçer:
+   • Önlisans seçilirse 265 önlisans bölümü listelenir (varsayılan: Bilgisayar Programcılığı) ve ikincil şart olarak "Herhangi bir önlisans" (varsayılan: Evet) aranabilir.
+   • Lisans seçilirse 378 lisans bölümü listelenir (varsayılan: Psikolojik Danışmanlık ve Rehberlik) ve ikincil şart olarak "Herhangi bir lisans" (varsayılan: Evet) aranabilir.
+
+ » Seçilen bölüm Excel çıktısında ayrı bir sayfa adı olarak, TXT çıktısında ise ayrı bir başlık olarak görünür. İkincil şart "Evet" seçildiğinde ilgili ilanlar ayrı bir sayfada/başlıkta toplanır.
+
+📌  NOT 2 (v1.1.0 - Durdurma Desteği): Tarama sırasında "Durdur" butonuna basıldığında, o ana kadar bulunan uygun ilanlar kaybolmaz; dosyaya kaydedilir ve ekranda "Tarama Durduruldu" başlıklı özel bir bilgilendirme penceresi açılır.
+
+⚠️  Projeyi tıkla-çalıştır mantığıyla kullanacak kişilerin extra bir şey yapmasına gerek yoktur.
