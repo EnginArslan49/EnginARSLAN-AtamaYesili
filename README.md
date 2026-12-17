@@ -6,14 +6,14 @@
 <!-- Dinamik alt başlık -->
 <div align="center">
   <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=75&lines=Kariyer+Kap%C4%B1s%C4%B1+ilanlar%C4%B1n%C4%B1+4+bot+ile+otomatik+taray%C4%B1n.;%C3%96nlisans+ve+Lisans+kriterlerinize+uygun+Excel%2FTXT+raporu+al%C4%B1n." alt="Dinamik proje açıklaması"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=75&lines=Kariyer+Kap%C4%B1s%C4%B1+ilanlar%C4%B1n%C4%B1+4+bot+ile+tek+ekrandan+taray%C4%B1n.;Orta%C3%B6%C4%9Fretim%2C+%C3%96nlisans+ve+Lisans+Excel%2FTXT+raporu+al%C4%B1n." alt="Dinamik proje açıklaması"/>
   </a>
 </div>
 
 <!-- Proje rozetleri -->
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0">
-    <img src="https://img.shields.io/badge/SON%20SÜRÜM-v1.1.0-2ea44f?style=for-the-badge" alt="Son Sürüm v1.1.0"/>
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.1">
+    <img src="https://img.shields.io/badge/SON%20SÜRÜM-v1.1.1-2ea44f?style=for-the-badge" alt="Son Sürüm v1.1.1"/>
   </a>
   <a href="https://www.microsoft.com/tr-tr/windows">
     <img src="https://img.shields.io/badge/PLATFORM-Windows%2010%20%7C%2011-blue?style=for-the-badge&logo=windows" alt="Windows 10 ve 11"/>
@@ -23,9 +23,9 @@
   </a>
 </p>
 
-<!-- v1.1.0 kurulum ekranı -->
+<!-- v1.1.1 ana ekran -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/EnginArslan49/EnginARSLAN-AtamaYesili/master/v1.1.0/arayuzler/001-Kurulum%20Sayfas%C4%B1%20-%C3%96nlisans-%20Light%20(Ayd%C4%B1nl%C4%B1k)%20Tema.png" width="85%" alt="Atama Yeşili v1.1.0 Kurulum Ekranı - Önlisans - Light Tema"/>
+  <img src="https://raw.githubusercontent.com/EnginArslan49/EnginARSLAN-AtamaYesili/master/v1.1.1/arayuzler/001-Kurulum%20Sayfas%C4%B1%20-%C3%96nlisans-%20Light%20(Ayd%C4%B1nl%C4%B1k)%20Tema.png" width="85%" alt="Atama Yeşili v1.1.1 Tek Ekran Yönetim Arayüzü - Light Tema"/>
 </div>
 
 <p align="center">
@@ -53,14 +53,15 @@
 
 **Engin ARSLAN ile Atama Yeşili**, Kariyer Kapısı platformunda yayımlanan kamu personeli alım ilanlarını belirlenen eğitim düzeylerine ve bölümlere göre otomatik olarak taramak, uygun ilanları Excel veya TXT raporu hâlinde sunmak amacıyla geliştirilmiş bir Windows masaüstü uygulamasıdır.
 
-**v1.1.0 sürümüyle birlikte uygulamanın eğitim düzeyi kapsamı genişletilerek hem önlisans hem de lisans mezuniyet şartlarına yönelik ilanların taranabilmesi sağlanmıştır.**
+**v1.1.1 sürümüyle birlikte bir önceki sürümde yer alan önlisans ve lisans bölümlerine ek olarak ortaöğretim bölümleri de uygulamaya dâhil edilmiş; çift yapılı ekran tasarımı terk edilerek tek ekrandan yönetim sağlayan profesyonel bir arayüz tasarımına geçilmiştir.**
 
 Uygulama, aşağıdaki eğitim düzeylerine yönelik ilanları takip etmek isteyen kullanıcılar için hazırlanmıştır:
 
-1. **Önlisans Bölümleri (265 Bölüm):** Belirlenen önlisans programlarına veya herhangi bir önlisans programından mezun olma şartına yönelik ilanlar.
-2. **Lisans Bölümleri:** Lisans düzeyindeki bölüm ve mezuniyet şartlarına yönelik ilanlar.
+1. **Ortaöğretim Bölümleri:** Ortaöğretim düzeyindeki bölüm ve mezuniyet şartlarına yönelik ilanlar.
+2. **Önlisans Bölümleri (265 Bölüm):** Belirlenen önlisans programlarına veya herhangi bir önlisans programından mezun olma şartına yönelik ilanlar.
+3. **Lisans Bölümleri:** Lisans düzeyindeki bölüm ve mezuniyet şartlarına yönelik ilanlar.
 
-Kullanıcılar hangi eğitim düzeyinde ve hangi bölümlerde tarama yapılacağını, sonuçların hangi formatta kaydedileceğini kendileri belirleyebilir.
+Kullanıcılar hangi eğitim düzeyinde ve hangi bölümlerde tarama yapılacağını, sonuçların hangi formatta kaydedileceğini ve canlı tarama sürecini tek bir ekrandan kolayca yönetebilir.
 
 > **💡 Önemli Not:** Uygulama yalnızca ilanları tarar ve raporlar. Kullanıcı adına başvuru yapmaz, kişisel hesaplara giriş gerçekleştirmez ve e-Devlet şifresi talep etmez.
 
@@ -73,28 +74,28 @@ Kullanıcılar hangi eğitim düzeyinde ve hangi bölümlerde tarama yapılacağ
 ## ⬇️ Uygulamayı İndir
 
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0">
-    <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.1.0-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir"/>
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.1">
+    <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.1.1-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir"/>
   </a>
 </p>
 
-<details open>
-  <summary><strong>📥 v1.1.0 İndirme ve Kurulum Dosyaları</strong></summary>
+<details>
+  <summary><strong>📥 v1.1.1 İndirme ve Kurulum Dosyaları</strong></summary>
 
-**Güncel sürüm:** v1.1.0
+**Güncel sürüm:** v1.1.1
 
-**Yayın tarihi:** 16 Aralık 2026
+**Yayın tarihi:** 17 Aralık 2026
 
 **Sürümün öne çıkan yenilikleri:**
 
-- Lisans bölümleri desteği.
-- Genişletilmiş bölüm seçim altyapısı.
-- Önlisans ve lisans düzeyinde ilan tarama desteği.
-- Önceki sürümdeki 265 önlisans bölümünün korunması.
+- **Ortaöğretim bölümleri desteği** eklendi.
+- Önlisans ve lisans düzeyindeki bölüm desteği korundu.
+- **Çift yapılı ekran tasarımı terk edilerek** tüm kontrollerin **tek ekrandan yönetildiği profesyonel arayüz tasarımına** geçildi.
+- Kurulum ve tarama süreçleri tek çalışma ekranında birleştirilerek kullanım deneyimi sadeleştirildi ve hızlandırıldı.
 
 <p align="center">
-  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0">
-    <img src="https://img.shields.io/badge/v1.1.0%20İNDİR-GitHub%20Releases-2ea44f?style=for-the-badge&logo=github" alt="v1.1.0 İndir"/>
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.1">
+    <img src="https://img.shields.io/badge/v1.1.1%20İNDİR-GitHub%20Releases-2ea44f?style=for-the-badge&logo=github" alt="v1.1.1 İndir"/>
   </a>
 </p>
 
@@ -114,14 +115,15 @@ Kullanıcılar hangi eğitim düzeyinde ve hangi bölümlerde tarama yapılacağ
 
 ## 🔄 Önceki Sürümden Farklar
 
-v1.1.0 sürümü, v1.0.5 sürümündeki mevcut özellikleri koruyarak eğitim düzeyi ve bölüm seçimi kapsamını genişletmektedir.
+v1.1.1 sürümü, v1.1.0 sürümündeki önlisans ve lisans altyapısını koruyarak ortaöğretim desteğini eklemekte ve arayüz mimarisini tek ekrandan yönetime geçirmektedir.
 
-| Özellik | v1.0.5 | v1.1.0 |
+| Özellik | v1.1.0 | v1.1.1 |
 |---|---|---|
+| Ortaöğretim bölümleri | Bulunmuyor | Eklendi |
 | Önlisans bölümleri | 265 bölüm | Korundu |
-| Lisans bölümleri | Bulunmuyor | Eklendi |
-| Eğitim düzeyi seçimi | Önlisans | Önlisans ve Lisans |
-| Bölüm seçimi | Destekleniyor | Genişletildi |
+| Lisans bölümleri | Var | Korundu |
+| Eğitim düzeyi seçimi | Önlisans ve Lisans | Ortaöğretim, Önlisans ve Lisans |
+| Arayüz mimarisi | Çift yapılı ekran tasarımı | Tek ekrandan profesyonel yönetim |
 | Bölüm bazlı tarama | Var | Korundu |
 | 4 paralel tarayıcı botu | Var | Korundu |
 | Excel ve TXT raporlama | Var | Korundu |
@@ -137,30 +139,30 @@ v1.1.0 sürümü, v1.0.5 sürümündeki mevcut özellikleri koruyarak eğitim d�
 
 ## ✨ Özellikler
 
-<details open>
+<details>
   <summary><strong>🔍 Otomatik ve Bölüm Bazlı İlan Tarama</strong> <em>(Detaylar için tıklayın)</em></summary>
 
 - Kariyer Kapısı üzerindeki ilanları otomatik olarak tarar.
-- **265 önlisans bölümü** ve lisans düzeyindeki bölümler için eşleştirme yapar.
-- Önlisans ve lisans eğitim düzeylerine yönelik ilanları değerlendirir.
+- **Ortaöğretim**, **265 önlisans bölümü** ve **lisans** düzeyindeki bölümler için eşleştirme yapar.
+- Üç farklı eğitim düzeyine yönelik ilanları tek çatı altında değerlendirir.
 - **4 farklı Chrome tarayıcısı (bot)** üzerinden eş zamanlı ve paralel tarama gerçekleştirir.
 - Tarama sonuçlarını birleştirir ve tekrar eden ilan kayıtlarını temizler.
 
 </details>
 
-<details open>
+<details>
   <summary><strong>⚙️ Dinamik Arama ve Genişletilmiş Bölüm Seçimi</strong> <em>(Detaylar için tıklayın)</em></summary>
 
-- Kullanıcı taramak istediği eğitim düzeyini (Önlisans / Lisans) seçebilir.
+- Kullanıcı taramak istediği eğitim düzeyini (**Ortaöğretim / Önlisans / Lisans**) seçebilir.
 - İlgili eğitim düzeyine ait bölümler arasından seçim yapabilir.
 - Birden fazla bölüm veya kriter aynı anda etkinleştirilebilir.
 - İstenmeyen bölümler devre dışı bırakılabilir.
 - Genel durum panosu yalnızca seçilen kriterlerin ve bölümlerin sayaçlarını gösterir.
-- Tarama sırasında **Ayarlar** butonuyla kurulum ekranına geri dönülerek seçimler güncellenebilir.
+- Tek ekranlı yönetim yapısı sayesinde ekranlar arası geçiş yapmadan tüm seçimler anlık olarak güncellenebilir.
 
 </details>
 
-<details open>
+<details>
   <summary><strong>📄 Excel ve TXT Raporlama</strong> <em>(Detaylar için tıklayın)</em></summary>
 
 - Sonuçlar Excel (`.xlsx`) veya TXT (`.txt`) formatında kaydedilebilir.
@@ -172,11 +174,10 @@ v1.1.0 sürümü, v1.0.5 sürümündeki mevcut özellikleri koruyarak eğitim d�
 
 </details>
 
-<details open>
-  <summary><strong>🎨 Gelişmiş Kullanıcı Arayüzü</strong> <em>(Detaylar için tıklayın)</em></summary>
+<details>
+  <summary><strong>🎨 Tek Ekranlı Profesyonel Kullanıcı Arayüzü</strong> <em>(Detaylar için tıklayın)</em></summary>
 
-- **Üç aşamalı arayüz akışı:** Kurulum ekranı, canlı tarama ekranı ve Tarama Sonuç Ekranı.
-- Ekranlar arasında kayma (slide) animasyonu.
+- **Tek ekrandan yönetim:** Çift yapılı ekran tasarımı terk edilerek ayarlar, bölüm seçimleri, format tercihi ve canlı tarama kontrolleri tek bir profesyonel ekranda toplandı.
 - **4 ayrı tarayıcı botu** için bağımsız log panelleri.
 - Aktif ilan göstergesi.
 - Canlı tarama sayaçları.
@@ -187,7 +188,7 @@ v1.1.0 sürümü, v1.0.5 sürümündeki mevcut özellikleri koruyarak eğitim d�
 
 </details>
 
-<details open>
+<details>
   <summary><strong>🛡️ Güvenlik, Kararlılık ve Gelişmiş Durdurma</strong> <em>(Detaylar için tıklayın)</em></summary>
 
 - **Gelişmiş durdurma** mekanizması sayesinde tarama işlemi güvenli biçimde sonlandırılabilir.
@@ -205,33 +206,31 @@ v1.1.0 sürümü, v1.0.5 sürümündeki mevcut özellikleri koruyarak eğitim d�
 
 ## ⚙️ Nasıl Çalışır?
 
-Uygulamanın çalışma süreci üç ana aşamadan oluşur.
+v1.1.1 ile birlikte çift ekran geçişi kaldırılmış, tüm yönetim ve tarama süreci tek bir profesyonel ekrandan yürütülecek şekilde sadeleştirilmiştir.
 
-<details open>
-  <summary><strong>1️⃣ Kurulum Ekranı</strong></summary>
+<details>
+  <summary><strong>1️⃣ Tek Ekranlı Yönetim ve Yapılandırma</strong></summary>
 
-Uygulama ilk açıldığında doğrudan tarama ekranı yerine kurulum ekranı görüntülenir.
+Uygulama açıldığında tüm ayarlar ve kontrol araçları tek bir merkezî ekranda sunulur.
 
 Bu ekranda kullanıcı:
 
-- Tarama yapmak istediği eğitim düzeyini (**Önlisans veya Lisans**) seçer.
+- Tarama yapmak istediği eğitim düzeyini (**Ortaöğretim, Önlisans veya Lisans**) seçer.
 - İlgili eğitim düzeyindeki bölümleri belirler.
 - Birden fazla bölüm veya kriteri aynı anda etkinleştirebilir.
 - İstemediği bölümleri devre dışı bırakabilir.
 - Sonuçların Excel veya TXT formatında kaydedilmesini belirler.
 
-Seçimler tamamlandıktan sonra **Devam →** butonuna basılarak tarama ekranına geçilir.
+Ekran değiştirmeye gerek kalmadan aynı panel üzerinden tarama başlatılır.
 
 </details>
 
-<details open>
-  <summary><strong>2️⃣ Tarama Ekranı</strong></summary>
+<details>
+  <summary><strong>2️⃣ Canlı Tarama ve İzleme</strong></summary>
 
-Kurulum ekranından tarama ekranına geçişte kayma animasyonu uygulanır.
+Tarama başlatıldığında tüm işlem aynı ekran üzerinden canlı olarak takip edilir:
 
-Tarama ekranında:
-
-1. Seçilen önlisans ve/veya lisans bölümlerine göre ilanlar taranmaya başlanır.
+1. Seçilen ortaöğretim, önlisans ve/veya lisans bölümlerine göre ilanlar taranmaya başlanır.
 2. **4 Chrome tarayıcısı (bot)** paralel olarak çalışarak tarama süresini kısaltır.
 3. Her tarayıcının işlem kayıtları ayrı log panellerinde gösterilir.
 4. Aktif olarak incelenen ilan takip edilebilir.
@@ -240,14 +239,12 @@ Tarama ekranında:
 7. Bulunan ilanlar birleştirilir ve tekrar eden kayıtlar temizlenir.
 8. Sonuçlar kullanıcının seçtiği dosya formatında kaydedilir.
 
-**Ayarlar butonu:** Tarama ekranındayken bölüm veya format seçimlerini değiştirmek isterseniz Ayarlar butonuyla kurulum ekranına geri dönebilirsiniz.
-
 </details>
 
-<details open>
+<details>
   <summary><strong>3️⃣ Tarama Sonuç Ekranı</strong></summary>
 
-4 botun ilan tarama işlemlerini ve rapor oluşturma sürecini tamamlamasının ardından kullanıcı otomatik olarak **Tarama Sonuç Ekranı**na yönlendirilir.
+4 botun ilan tarama işlemlerini ve rapor oluşturma sürecini tamamlamasının ardından **Tarama Sonuç Ekranı** görüntülenir.
 
 Bu ekranda:
 
@@ -265,13 +262,13 @@ Bu ekranda:
 
 ## 🚀 Kullanım
 
-1. [v1.1.0 sürümünün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.0) açın.
+1. [v1.1.1 sürümünün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.1) açın.
 2. İlgili sürümün sayfasındaki EXE dosyasını indirin.
 3. İndirilen dosyayı bilgisayarınızda çalıştırın.
-4. Açılan kurulum ekranında taramak istediğiniz eğitim düzeyini ve bölümleri belirleyin.
+4. Açılan tek ekranlı yönetim panelinde taramak istediğiniz eğitim düzeyini (**Ortaöğretim, Önlisans veya Lisans**) ve bölümleri belirleyin.
 5. Sonuçların kaydedileceği formatı seçin. Varsayılan olarak Excel seçilidir.
-6. **Devam →** butonuna basarak tarama ekranına geçin.
-7. 4 paralel botun tarama işlemini uygulama arayüzünden takip edin.
+6. Aynı ekran üzerinden taramayı başlatın.
+7. 4 paralel botun tarama işlemini uygulama arayüzündeki canlı panellerden takip edin.
 8. Tarama tamamlandığında açılan **Tarama Sonuç Ekranı**ndan özet bilgileri kontrol edin.
 9. Oluşturulan rapor dosyasını açın.
 10. Rapordaki ilan bağlantılarını inceleyerek başvuru koşullarını Kariyer Kapısı üzerinden kontrol edin.
@@ -292,7 +289,7 @@ Excel varsayılan çıktı formatıdır.
 
 Excel raporunda:
 
-- Seçilen önlisans ve lisans kriterleri/bölümleri ayrı çalışma sayfalarında (sheet) oluşturulur.
+- Seçilen ortaöğretim, önlisans ve lisans kriterleri/bölümleri ayrı çalışma sayfalarında (sheet) oluşturulur.
 - Sütun başlıkları renklendirilir.
 - Sütun genişlikleri içeriklere göre otomatik ayarlanır.
 - İlan bilgileri düzenli ve okunabilir şekilde sunulur.
