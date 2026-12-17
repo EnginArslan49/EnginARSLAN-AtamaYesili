@@ -1,0 +1,11 @@
+🔔  Aşağıda yer alan kütüphaneler yalnızca projeyi (v1.1.1) "(v1.1.1)EnginARSLAN-AtamaYesili.py" dosyası ile geliştirecek kişilerin gereksinim duyduğu kütüphanelerdir ve bu kütüphaneler CMD, PowerShell gibi bir komut arayüzü aracılığıyla projelerine (pip install kutuphaneAdi) şeklinde indirmelidirler.
+
+1) selenium (Tarayıcı üzerinden veri çekmek için)
+2) openpyxl (Excel çıktıları için)
+3) pyinstaller (Python dosyasını exe dosyasına çevirmek için)
+
+Tek satırda kütüphaneleri kurma: pip install selenium openpyxl pyinstaller
+
+📌 (Ortaöğretim Desteği + Tek Ekranlı Ara Yüz): Bu sürümde bir önceki versiyonlarda bulunan çift ekranlı yapı bırakılıp tek ekrandan yönetilebilen profesyonel ara yüze geçilmiş olup ortaöğretim mezuniyet derecesi ve bölümleri de eklenmiştir.
+
+⚠️  Projeyi tıkla-çalıştır mantığıyla kullanacak kişilerin extra bir şey yapmasına gerek yoktur.
