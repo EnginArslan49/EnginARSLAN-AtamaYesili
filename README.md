@@ -25,7 +25,11 @@
 
 <!-- v1.1.1 ana ekran -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/EnginArslan49/EnginARSLAN-AtamaYesili/master/v1.1.1/arayuzler/001-Kurulum%20Sayfas%C4%B1%20-%C3%96nlisans-%20Light%20(Ayd%C4%B1nl%C4%B1k)%20Tema.png" width="85%" alt="Atama Yeşili v1.1.1 Tek Ekran Yönetim Arayüzü - Light Tema"/>
+  <img
+    src="https://raw.githubusercontent.com/EnginArslan49/EnginARSLAN-AtamaYesili/master/v1.1.1/arayuzler/001-YEN%C4%B0%20TEMA%20Kurulum%20Sayfas%C4%B1%20(Ayd%C4%B1nl%C4%B1k%20Tema).png"
+    width="85%"
+    alt="Atama Yeşili v1.1.1 Tek Ekran Yönetim Arayüzü - Light Tema"
+  />
 </div>
 
 <p align="center">
