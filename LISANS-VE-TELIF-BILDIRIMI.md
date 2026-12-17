@@ -4,7 +4,7 @@
 ![License](https://img.shields.io/badge/LICENSE-APACHE%202.0-2196F3?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/LANGUAGE-TR%20%7C%20EN-16A085?style=for-the-badge)
 
-![Animated Copyright](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=2196F3&center=true&vCenter=true&width=750&lines=ORIGINAL+PROJECT+BY+ENGIN+ARSLAN;COPYRIGHT+MUST+BE+PRESERVED;OPEN+SOURCE.+RESPECT+THE+ORIGINAL+AUTHOR.)
+![Animasyonlu Telif Hakkı](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=2196F3&center=true&vCenter=true&width=750&lines=ENGIN+ARSLAN+TARAFINDAN+GELISTIRILMISTIR;TELIF+HAKLARI+KORUNMALIDIR;ACIK+KAYNAK.+ORIJINAL+GELISTIRICIYE+SAYGI+GOSTERIN.)
 
 **[🇹🇷 TÜRKÇE](#turkce) | [🇬🇧 ENGLISH](#english)**
 
