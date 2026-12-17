@@ -44,9 +44,9 @@
 - [✨ Özellikler](#ozellikler)
 - [⚙️ Nasıl Çalışır?](#nasil-calisir)
 - [🚀 Kullanım](#kullanim)
+- [📜 Kullanım Koşulları](#kullanim-kosullari)
 - [📊 Rapor Formatları](#rapor-formatlari)
 - [⚠️ Önemli Bilgilendirme](#onemli-bilgilendirme)
-- [📜 Kullanım Koşulları](#kullanim-kosullari)
 - [📱 İletişim ve Sosyal Medya](#iletisim-ve-sosyal-medya)
 
 ---
@@ -281,6 +281,20 @@ Bu ekranda:
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
 </p>
 
+<a id="kullanim-kosullari"></a>
+
+## Kullanım Koşulları
+
+<p align="center">
+  <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/blob/master/LISANS-VE-TELIF-BILDIRIMI.md">
+    <img src="https://img.shields.io/badge/Lisans%20ve%20telif%20hakkı%20dosyası%20için-buraya%20tıkla-success?style=for-the-badge&logo=github" alt="Lisans ve Telif hakkı dosyasına yönlendirme"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
+</p>
+
 <a id="rapor-formatlari"></a>
 
 ## 📊 Rapor Formatları
@@ -361,21 +375,6 @@ Tarih: 16.12.2026 19:05
 - İnternet bağlantısı, Kariyer Kapısı'nın erişilebilirliği ve sayfa yapısındaki değişiklikler tarama performansını etkileyebilir.
 - Uygulama başvuru yapmaz, kullanıcı adına işlem gerçekleştirmez ve atama garantisi vermez.
 - Nihai uygunluk değerlendirmesi ilgili kurumun yayımladığı resmî ilan metnine göre yapılmalıdır.
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
-</p>
-
-<a id="kullanim-kosullari"></a>
-
-## 📜 Kullanım Koşulları
-
-Bu proje kişisel ve eğitim amaçlı geliştirilmiştir.
-
-- Uygulama kişisel kullanım amacıyla ücretsiz olarak kullanılabilir.
-- Uygulamanın izinsiz şekilde ücretli olarak satılması veya ticari ürün gibi sunulması uygun değildir.
-- Uygulama yeniden dağıtılırken geliştirici ve proje kaynağı belirtilmelidir.
-- Uygulamanın değiştirilmiş sürümleri, orijinal proje ile karıştırılmayacak şekilde paylaşılmalıdır.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
