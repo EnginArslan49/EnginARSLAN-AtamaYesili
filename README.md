@@ -269,13 +269,14 @@ Bu ekranda:
 1. [v1.1.1 sürümünün indirme sayfasını](https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.1) açın.
 2. İlgili sürümün sayfasındaki EXE dosyasını indirin.
 3. İndirilen dosyayı bilgisayarınızda çalıştırın.
-4. Açılan tek ekranlı yönetim panelinde taramak istediğiniz eğitim düzeyini (**Ortaöğretim, Önlisans veya Lisans**) ve bölümleri belirleyin.
-5. Sonuçların kaydedileceği formatı seçin. Varsayılan olarak Excel seçilidir.
-6. Aynı ekran üzerinden taramayı başlatın.
-7. 4 paralel botun tarama işlemini uygulama arayüzündeki canlı panellerden takip edin.
-8. Tarama tamamlandığında açılan **Tarama Sonuç Ekranı**ndan özet bilgileri kontrol edin.
+4. Açılan tek ekranlı yönetim panelinde atama ilanını taratmak istediğiniz eğitim düzeyini (**Ortaöğretim, Önlisans veya Lisans**) ve alt kriterlerini (**Herhangi bir Ortaöğretim, Herhangi bir Önlisans veya Herhangi bir Lisans**) belirleyip işaretleyin.
+5. Aynı ekran üzerinden **"Taramayı Başlat"** butonuna tıklayın.
+6. 4 paralel botun tarama işlemini uygulama arayüzündeki canlı panellerden takip edin.
+7. Tarama tamamlandığında açılan **Tarama Sonuç Ekranı**ndan özet bilgileri kontrol edin.
+8. Sonuçları kontrol edin, size uygun ilan varsa otomatik olarak bilgileri hangi formatta (txt-metin belgesi veya xlsx-excel belgesi) kaydedebileceğiniz sorulur, formatınızı seçip kaydedin.
 9. Oluşturulan rapor dosyasını açın.
 10. Rapordaki ilan bağlantılarını inceleyerek başvuru koşullarını Kariyer Kapısı üzerinden kontrol edin.
+11. İlgili ilanın varsa ek koşullarını kontrol edip başvurunuzu gönül rahatlığıyla gerçekleştirebilirsiniz.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
