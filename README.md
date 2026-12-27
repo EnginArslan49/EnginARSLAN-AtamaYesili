@@ -77,11 +77,16 @@ Kullanıcılar hangi eğitim düzeyinde ve hangi bölümlerde tarama yapılacağ
 
 ## ⬇️ Uygulamayı İndir
 
+
 <p align="center">
   <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/releases/tag/v1.1.1">
-    <img src="https://img.shields.io/badge/EN%20GÜNCEL%20SÜRÜMÜ%20İNDİR-v1.1.1-success?style=for-the-badge&logo=github" alt="En Güncel Sürümü İndir"/>
+    <img
+      src="https://img.shields.io/badge/EN%20G%C3%9CNCEL%20S%C3%9CR%C3%9CM%C3%9C%20%C4%B0ND%C4%B0R-v1.1.1-success?style=for-the-badge&logo=github"
+      alt="En Güncel Sürümü İndir"
+    />
   </a>
 </p>
+
 
 <details>
   <summary><strong>📥 v1.1.1 İndirme ve Kurulum Dosyaları</strong></summary>
@@ -286,11 +291,16 @@ Bu ekranda:
 
 ## Kullanım Koşulları
 
+
 <p align="center">
   <a href="https://github.com/EnginArslan49/EnginARSLAN-AtamaYesili/blob/master/LISANS-VE-TELIF-BILDIRIMI.md">
-    <img src="https://img.shields.io/badge/Lisans%20ve%20telif%20hakkı%20dosyası%20için-buraya%20tıkla-success?style=for-the-badge&logo=github" alt="Lisans ve Telif hakkı dosyasına yönlendirme"/>
+    <img
+      src="https://img.shields.io/badge/Lisans%20ve%20telif%20hakk%C4%B1%20dosyas%C4%B1%20i%C3%A7in-buraya%20t%C4%B1kla-success?style=for-the-badge&logo=github"
+      alt="Lisans ve Telif Hakkı Dosyası"
+    />
   </a>
 </p>
+
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Ayırıcı"/>
@@ -387,20 +397,22 @@ Tarih: 16.12.2026 19:05
 
 Projeyle ilgili görüş, öneri, hata bildirimi ve geliştirme talepleri için aşağıdaki kanalları kullanabilirsiniz.
 
+
 <p align="center">
-  <a href="https://github.com/EnginArslan49?tab=repositories" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-Projelerim-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <a href="https://github.com/EnginArslan49?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Projelerim-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projelerim">
   </a>
-  <a href="https://www.instagram.com/49engn04" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-Takip%20Et-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  <a href="https://www.instagram.com/49engn04">
+    <img src="https://img.shields.io/badge/Instagram-Takip%20Et-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Takip Et">
   </a>
-  <a href="https://www.youtube.com/@ramkafe" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/YouTube-RAM%20Kafe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  <a href="https://www.youtube.com/@ramkafe">
+    <img src="https://img.shields.io/badge/YouTube-RAM%20Kafe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="RAM Kafe YouTube">
   </a>
-  <a href="https://www.linkedin.com/in/engin-arslan-49e04/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Engin%20Arslan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/engin-arslan-49e04/">
+    <img src="https://img.shields.io/badge/LinkedIn-Engin%20Arslan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Engin Arslan">
   </a>
 </p>
+
 
 <p align="center">
   <strong>Saygılarımla,</strong><br/>
